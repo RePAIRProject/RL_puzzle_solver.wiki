@@ -2,6 +2,8 @@ The repository is composed of 5 modules: Preprocess, Feature Extraction, Compati
 
 Modules will be implemented using a classes. (Optional: each module will inherit from a basic module that provides common functionalities such as data/parameters loading/saving).
 
+Each module will load and call different methods, depending on the parameters given. (To be continued)
+
 #### Modules Input/Output and Parameters
 
 Every modules takes data, metadata (`json`) and a parameter file (`yaml`) as input, and outputs data, metadata and a copy of the input parameter file.
