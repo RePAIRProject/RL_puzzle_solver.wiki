@@ -1,4 +1,4 @@
-The repository is composed of 5 modules: Preprocess, Feature Extraction, Compatibility.RM, Compatibility.CM, Solver.
+The repository is composed of 4 modules: Preprocess, Feature Extraction, Compatibility, Solver.
 
 Modules will be implemented using a classes. (Optional: each module will inherit from a basic module that provides common functionalities such as data/parameters loading/saving).
 
@@ -19,8 +19,7 @@ By specifying an optional parameter, this sub-folder will uniquely named by addi
 module_folder_name = {
 'preprocess' : 'pieces',
 'feature_extraction' : 'features',
-'compatibility.rm' : 'compatibility/rm',
-'compatibility.cm' : 'compatibility/cm',
-'solver' : 'solutions',
+'compatibility' : 'experiments/{timestamp}_{rndstr}/cm',
+'solver' : 'experiments/{timestamp}_{rndstr}/solutions',
 }
 ```
