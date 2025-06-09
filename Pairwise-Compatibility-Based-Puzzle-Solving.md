@@ -1,5 +1,4 @@
-## Compatibility Based Puzzle Solving
-#### Puzzle, Pieces and features
+## Puzzle, Pieces and features
 
 What is *precisely* a piece?
 It is difficult to say. It could be an image, a polygon, a point cloud, etc. and it could be enriched with some features, like segmentation masks, bounding boxes, colours, hyper-spectral information etc.
@@ -12,10 +11,10 @@ In practice, pieces are given as an object with basic features (image or point c
 Sometime it can be necessary to distinguish between pieces $P_i$ and their extracted features $\mathrm{F}(P_i)$, we will not always do that in the following. To be more precise, there is be a map $\mathrm{F}: \mathcal{P} \to \mathcal{F}$ called **feature extractor**. Let $\psi$ be function that computes some quantity given a pair of pieces $P_i,P_j$. This will be encoded as a map $\psi: \mathcal{P}^2 \to H$, but most likely the map will factor through the feature extractor, meaning that  there exist a map $\hat{\psi}: \mathcal{F}^2 \to H$ such that $\hat{\psi} \circ \mathrm{F} = \psi$.
 
 
-##### Configurations
+## Configurations
 
 An object in the plane can described by the position $\mathrm{x} = (x,y) \in \mathbb{R}^2$ of its centroid and the angle $\theta$ of rotation around it.
-###### Angles
+### Angles
 We want to account for the periodicity of the angle. Thus we describe each object by an element of $Q := \mathbb{R}^2 \times S^1$, where $S^1$ is the unitary circle.
 We can describe $S^1$ as $\mathbb{R}/2\pi\mathbb{Z}$, that is, we identify two angles if they differ by an integer multiple of $2\pi$, or as a subset $\\{e^{i\theta} : \theta \in \mathbb{R}\\}$ of the complex plane.
 
@@ -23,7 +22,7 @@ To implement this effectively we could store a unitary complex number $e^{i\thet
 
 If we implement this simply as a number we should manually keep track of the periodicity.
 
-###### Relative Configurations
+### Relative Configurations
 A pair of objects in the plane is described by an element of $Q^2 := Q \times Q$.
 
 A translation $T_{\mathrm{v}}$ by a vector $\mathrm{v}$ acts on $Q$ by
@@ -59,7 +58,8 @@ $$J(\mathrm{x},\theta) := (- R_{-\theta}(\mathrm{x}),-\theta)$$
 Notice that $J: Q \to Q$ defines an involution, that is $J^2 = \mathrm{id}$.
 
 **In summary**, a relative configuration is a pair $(\mathrm{x},\theta)$ (or a triple $(x,y,\theta)$ if you prefer) that represents the configuration of the second object with respect to the first.
-#### Solutions
+
+## Solutions
 
 Intuitively speaking, a solution to a puzzle $\mathbb{P}$ of size $N$ can be described as a list of absolute configurations, one for each pieces, that is, a solution can be seen as an element of $Q^N$.
 The orbit of $E^+(2)$  acting on $Q^N$ is a class of equivalent solutions. Thus a solution should be defined more precisely as an equivalence class, that is, as an element of $Q^N/E^+(2)$.
@@ -69,8 +69,8 @@ As was done for the relative configuration of pairs of pieces, even in this case
 There are other ways to describe a solution, but they should be equivalent to this one. For example a solution could be given as a list of $N-1$ relative configurations $q_{ij}$ with $(i,j)$ and edge of $T(K_N)$, a spanning tree of the complete graph $K_N$. To get a solution as above, is enough to fix an anchor piece $p$ and a star centered in $p$ as a spanning tree.
 
 ---
-#### Relative Pairwise Compatibility
-###### Configuration score function and Pairwise compatibility
+## Relative Pairwise Compatibility
+### Configuration score function and Pairwise compatibility
 A *configuration scoring (or score) function (CSF)* is a mapping $$\phi: Q_{rel} \to \mathbb{R}$$that to each configuration assigns a score. The set of scoring functions is denoted by $\mathrm{CSF}(Q_{rel})$.
 
 A *(pairwise) compatibility function (PCF)* is a function that takes in input two pieces and gives a configuration score function
