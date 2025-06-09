@@ -70,8 +70,10 @@ for pieces $P_1,P_2 \in \mathcal{P}$, with $R_\theta$ and $J$ as above (see [[#C
 ---
 Given natural number $n$, a *pairwise score matrix (PSM)* is a matrix of scoring functions, that is, an element $\Phi$ of $M_n(\mathrm{CSF(Q_{rel})})$, or more explicitly
 $$\Phi: [N]^2 \to \mathrm{CSF}(Q_{rel}): (i,j) \mapsto \Phi_{ij}$$
-Let $\{P_1,\dots,P_n\} \subset \mathcal{P}$ be a puzzle. A PCF induces a PSM by setting:
-$$\Phi_{ij} := \Psi(P_i,P_j)$$
+Let $\{P_1,\dots,P_n\} \subset \mathcal{P}$ be a puzzle. A PCF induces a PSM by setting:\
+$$
+\Phi_{ij} := \Psi(P_i,P_j)
+$$
 We will often abuse the notation and denote this simply by $\Psi_{ij}$.
 
 
@@ -82,17 +84,3 @@ This kind of compatibility allows for pieces to be compatible even if they are n
 In many cases, however, we require the pieces to touch.
 
 On the other hand, in most cases we do not want pieces to overlap/compenetrate, thus $\Phi_{ij}(x,y,\theta)$ will be negative for every overlap configuration.
-
-## Solution methods
-
-### Solution from PCF
-
-Suppose we have computed a PCF  $\Psi: \mathbb{P}^2 \to \mathrm{CSF}(Q)$.
-
-How do we compute a solution?
-
-One idea will to pick, for each pair of pieces, the configuration with the highest score. For each $i,j$ the relative configuration $q_{ij}$ that maximises each $\Psi_{ij} \in \mathrm{CSF}(Q)$, that is:\
-$$q_{ij} = \arg \max_{q \in Q} \Psi_{ij}(q)$$
-In this way we construct a fully connected graph edge-weighted by $\Psi_{ij}(q_{ij})$. By computing a MST of this graph we obtain a solution of the puzzle.
-
-There are several issues. First of all, it may be that 
