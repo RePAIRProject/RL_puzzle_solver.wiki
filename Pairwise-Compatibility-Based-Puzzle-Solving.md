@@ -83,7 +83,7 @@ We must have
 
 $$\Psi(P_1,P_2,(\mathrm{x},\theta)) = \Psi(P_2,P_1,J(\mathrm{x},\theta)) = \Psi(P_2,P_1,(R_{-\theta}(-\mathrm{x}),-\theta)) $$
 
-for pieces $P_1,P_2 \in \mathcal{P}$, with $R_\theta$ and $J$ as above (see [[#Configurations]]).
+for pieces $P_1,P_2 \in \mathcal{P}$, with $R_\theta$ and $J$ as above (see [Configurations](#configurations)).
 
 ---
 Given natural number $n$, a *pairwise score matrix (PSM)* is a matrix of scoring functions, that is, an element $\Phi$ of $M_n(\mathrm{CSF(Q_{rel})})$, or more explicitly
