@@ -77,7 +77,11 @@ A *(pairwise) compatibility function (PCF)* is a function that takes in input tw
 
 $$\Psi: \mathcal{P}^2 \to \mathrm{CSF}(Q_{rel})$$
 
-or, equivalently, this can be seen a real valued function on concrete relative configurations: $$\Psi: \mathcal{P}^2 \times Q_{rel} \to \mathbb{R}$$We set $\Psi(P,P) = 0$ for every $P \in \mathcal{P}$.
+or, equivalently, this can be seen a real valued function on concrete relative configurations:
+
+$$\Psi: \mathcal{P}^2 \times Q_{rel} \to \mathbb{R}$$
+
+We set $\Psi(P,P) = 0$ for every $P \in \mathcal{P}$.
 
 We must have
 
