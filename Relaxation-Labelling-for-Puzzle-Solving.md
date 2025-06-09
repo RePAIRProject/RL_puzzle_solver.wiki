@@ -33,9 +33,11 @@ Replication dynamics are a dynamical system described by the equations
 
 $$\mathrm{p}^{(t+1)} = \mathrm{p}^{(t)} \odot \mathrm{q}^{(t)} / \mathrm{a}^{(t)}$$
 
-where the division is broadcasted in the natural way. More explicitly
+where the division is broadcasted in the natural way. More explicitly 
 
-$$ p^{(t+1)}_i(\lambda) = \frac{p_i^{(t)}(\lambda)q_i^{(t)}(\lambda)}{\sum_\nu p^{(t)}_{i}(\nu)q^{(t)}_{i}(\nu)}$$
+```math
+p^{(t+1)}_i(\lambda) = \frac{p_i^{(t)}(\lambda)q_i^{(t)}(\lambda)}{\sum_\nu p^{(t)}_{i}(\nu)q^{(t)}_{i}(\nu)}
+```
 
 Notice that for every $t$, $\mathrm{p}^{(t+1)}$ stays in the multi-simplex $(\Delta_M)^N$, in fact
 
